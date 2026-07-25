@@ -1,0 +1,171 @@
+/* Wordmark: KANI as tilted cut-out cards (echoes geokash's 7 letter images) */
+.mark {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  padding: 26px 0 4px;
+  flex-wrap: wrap;
+}
+.mark span {
+  display: inline-block;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 7px 11px;
+  background: var(--ink);
+  color: var(--blue);
+  border-radius: 3px;
+  box-shadow: 2px 3px 0 rgba(27, 29, 34, 0.25);
+}
+.mark span:nth-child(1) { transform: rotate(-6deg); }
+.mark span:nth-child(2) { transform: rotate(3deg) translateY(4px); }
+.mark span:nth-child(3) { transform: rotate(-2deg) translateY(-3px); }
+.mark span:nth-child(4) { transform: rotate(7deg); }
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--rail-w) minmax(0, 1fr);
+  gap: 36px;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 8px 30px 0;
+  align-items: start;
+}
+
+/* ---- left rail ---- */
+.rail {
+  position: sticky;
+  top: 18px;
+  padding-bottom: 40px;
+}
+.cat { margin-bottom: 24px; }
+.catHead {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding-bottom: 7px;
+  border-bottom: 1.5px solid var(--line);
+}
+.catHead:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.fill { flex: 1; }
+.count { font-size: 13px; color: var(--ink); font-family: var(--mono); }
+.chev { font-size: 10px; color: var(--dim); transition: transform 0.18s; }
+.catClosed .chev { transform: rotate(-90deg); }
+.catClosed .list { display: none; }
+
+.list { list-style: none; margin-top: 11px; }
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 4px 7px;
+  border-radius: 3px;
+}
+.ic { font-size: 16px; width: 20px; flex-shrink: 0; text-align: center; }
+.title { font-size: 13.5px; }
+.row:hover .title,
+.row:focus-visible .title { color: var(--ink); }
+.tbd { color: var(--dim); }
+.ext { font-size: 9px; color: var(--dim); margin-left: 3px; }
+
+/* ---- center collage ---- */
+.board {
+  position: relative;
+  min-height: 660px;
+  padding: 4px 0 30px;
+}
+.stickerObj {
+  position: absolute;
+  line-height: 1;
+  transition: transform 0.22s ease;
+  animation: float 9s ease-in-out infinite;
+  filter: drop-shadow(1px 2px 1px rgba(27, 29, 34, 0.18));
+}
+.stickerObj:hover { transform: scale(1.2) !important; z-index: 9; }
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -9px; }
+}
+.mid {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 5;
+}
+.catArt {
+  font-size: 12px;
+  line-height: 1.1;
+  white-space: pre;
+  text-align: center;
+  color: var(--ink);
+}
+.surprise {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+  cursor: pointer;
+}
+
+/* ---- blurb + menu bar ---- */
+.blurb {
+  max-width: 640px;
+  margin: 6px auto 0;
+  text-align: center;
+  color: var(--dim);
+  font-size: 12px;
+  font-weight: 300;
+  padding: 0 30px;
+}
+.menu {
+  border-top: 1.5px solid var(--line);
+  margin: 26px auto 0;
+  padding: 12px 30px 30px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: var(--maxw);
+  font-size: 12px;
+}
+.menuBtn {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 2px 0;
+}
+.pressed { background: var(--ink); color: var(--blue); padding: 2px 7px; border-radius: 2px; }
+.transport { letter-spacing: 0.35em; font-size: 14px; color: var(--dim); }
+.sp { flex: 1; }
+.copyright { margin-top: 6px; font-size: 11px; text-align: center; color: var(--dim); }
+
+/* ---- settings panel ---- */
+.settings { max-width: var(--maxw); margin: 0 auto; padding: 0 30px; }
+.panel {
+  border: 1.5px solid var(--line);
+  padding: 13px 16px;
+  font-size: 12px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  background: var(--paper-tint);
+}
+.lbl { color: var(--dim); }
+
+@media (max-width: 840px) {
+  .shell { grid-template-columns: 1fr; gap: 20px; }
+  .rail { position: static; }
+  .board { min-height: 420px; }
+}

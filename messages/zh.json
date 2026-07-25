@@ -1,0 +1,52 @@
+{
+  "site": {
+    "wordmark": "KANI",
+    "blurb": "这里是一个关于软件、山径、胶片，和那些微小重复之事的个人档案库，写给任何好奇到愿意点来点去的人。没有广告，没有弹窗，没有订阅。没有结构也没有主题，只是一个可以漫无目的浏览的地方。",
+    "surprise": "随机页面",
+    "copyright": "© 2026 嘉旎 · 用 next.js + velite 搭建"
+  },
+  "menu": {
+    "settings": "设置>",
+    "menu": "菜单"
+  },
+  "settings": {
+    "language": "语言",
+    "mode": "模式",
+    "drawers": "抽屉",
+    "work": "正经模式",
+    "explore": "探索模式",
+    "allOpen": "全展开",
+    "collapsed": "全折叠"
+  },
+  "categories": {
+    "software": "软件",
+    "outside": "户外",
+    "film": "胶片",
+    "daily": "日常",
+    "things": "收藏",
+    "other": "其他",
+    "contact": "联系"
+  },
+  "categoryGloss": {
+    "software": "写过的东西",
+    "outside": "云的来处",
+    "film": "大多是 35mm",
+    "daily": "我想要的循环",
+    "things": "是收集，不是购物",
+    "other": "剩下的",
+    "contact": "打个招呼"
+  },
+  "work": {
+    "selectedWork": "精选项目",
+    "experience": "经历",
+    "resume": "简历",
+    "placeholder": "待填充。"
+  },
+  "entry": {
+    "tbd": "待定",
+    "enOnly": "仅英文",
+    "zhOnly": "仅中文",
+    "back": "返回",
+    "visit": "前往 ↗"
+  }
+}

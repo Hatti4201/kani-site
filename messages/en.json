@@ -1,0 +1,52 @@
+{
+  "site": {
+    "wordmark": "KANI",
+    "blurb": "This site is a personal archive of software, trails, film, and the small repeating things — made for anyone curious enough to click around. No ads, no pop-ups, no newsletter. No structure and no theme, just a space to browse without purpose.",
+    "surprise": "Surprise Page",
+    "copyright": "© 2026 Jiani · built with next.js + velite"
+  },
+  "menu": {
+    "settings": "Settings>",
+    "menu": "MENU"
+  },
+  "settings": {
+    "language": "language",
+    "mode": "mode",
+    "drawers": "drawers",
+    "work": "work",
+    "explore": "explore",
+    "allOpen": "all open",
+    "collapsed": "collapsed"
+  },
+  "categories": {
+    "software": "Software",
+    "outside": "Outside",
+    "film": "Film",
+    "daily": "Daily",
+    "things": "Things",
+    "other": "Other",
+    "contact": "Contact"
+  },
+  "categoryGloss": {
+    "software": "things I built",
+    "outside": "where the clouds come from",
+    "film": "35mm, mostly",
+    "daily": "the loop I want",
+    "things": "collected, not bought",
+    "other": "leftovers",
+    "contact": "say hi"
+  },
+  "work": {
+    "selectedWork": "Selected Work",
+    "experience": "Experience",
+    "resume": "Resume",
+    "placeholder": "To be filled."
+  },
+  "entry": {
+    "tbd": "TBD",
+    "enOnly": "EN only",
+    "zhOnly": "ZH only",
+    "back": "back",
+    "visit": "visit ↗"
+  }
+}

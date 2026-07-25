@@ -1,0 +1,70 @@
+/* =========================================================================
+   KANI — design tokens (frozen from prototype v4)
+   The reference palette was measured from geokash: page bg #C4DAFC, black ink,
+   white-stroke "sticker" hover. Fonts: DM Mono (latin) + Noto Sans SC (cjk).
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap');
+
+:root {
+  --blue: #c4dafc;
+  --ink: #1b1d22;
+  --dim: #5c6473;
+  --line: #1b1d22;
+  --hair: rgba(27, 29, 34, 0.22);
+  --paper-tint: rgba(255, 255, 255, 0.28);
+
+  --mono: 'DM Mono', ui-monospace, Menlo, monospace;
+  --cjk: 'Noto Sans SC', sans-serif;
+
+  --maxw: 1180px;
+  --rail-w: 270px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--blue);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.55;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* When the html lang is zh, prefer the CJK stack. Elements that must stay
+   monospace (counts, transport glyphs) opt back in with .mono. */
+html[lang='zh'] body {
+  font-family: var(--cjk);
+}
+.mono {
+  font-family: var(--mono);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---- the signature hover: black text wrapped in a white sticker outline ---- */
+.sticker-hover {
+  text-shadow:
+    1.4px 0 0 #fff, -1.4px 0 0 #fff, 0 1.4px 0 #fff, 0 -1.4px 0 #fff,
+    1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff, -1px -1px 0 #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
